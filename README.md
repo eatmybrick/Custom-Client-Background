@@ -59,4 +59,6 @@ It’s designed to pair with Fixed Resizable Hybrid so scaled UIs don’t leave 
 ## Contact
 Feel free to contact me on Discord with any questions on how it works, or anything else really - (ID: Sleefman)
 
+##
 
+Built by eatmybrick, with (a lot of) assistance from ChatGPT.
